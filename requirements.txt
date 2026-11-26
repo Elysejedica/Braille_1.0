@@ -1,0 +1,9 @@
+opencv-python
+numpy
+streamlit
+gTTS
+scikit-learn
+scikit-image
+joblib
+langdetect
+# ultralytics   (mode yolo)
